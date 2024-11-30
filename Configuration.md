@@ -5,11 +5,11 @@ load a config to start configuring fan settings.
 
 In YAMDCC, click `File`, then `Load config`. Navigate to your laptop's config.
 
-At the time of writing, there's only one config, for my (Sparronator9999's) specific MSI laptop.
+In order, you should try the following configs:
 
-If you also have an MSI laptop with a 10th-gen Intel CPU or later, try this config
-(`MSI GF63 Thin 11SC.xml`). If it doesn't work, your laptop has a 9th-gen or older Intel CPU, or
-you have a non-MSI laptop, you will have to [make your own config](https://github.com/Sparronator9999/YAMDCC/wiki/Config-tutorial).
+1.  The config made for your laptop, e.g. `MSI-GF63-Thin-11SC.xml` (the only laptop-specific config at the time of writing).
+2.  A config made for an almost identical laptop model, e.g. if your laptop is `11UC` or `11UD` instead of `11SC`. The fan curves may be identical between these models. You shouldn't mix CPU generations, though. **If unsure, try the third option:**
+3.  One of the two generic configs: `MSI-9th-gen-or-older.xml` or `MSI-10th-gen-or-newer.xml`. You can use the [EC-to-config tool](https://github.com/Sparronator9999/YAMDCC/wiki/Config-tutorial#with-yamdcc) to get your laptop's fan curve.
 
 You should now see a fan curve similar to the following:
 
@@ -22,7 +22,7 @@ your laptop, and cannot be modified.
 
 This is where you will do most of your fan profile tweaking.
 
-*TODO: screenshot*
+*TODO: screenshot. The points below will be marked on the image when (finally) added.*
 
 From top to bottom, left to right, the interface elements (excluding the top toolbar) are:
 1.  **Fan selection**: On MSI laptops, there will be two options here: `CPU Fan` and `GPU Fan`,

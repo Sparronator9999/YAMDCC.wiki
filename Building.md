@@ -20,7 +20,7 @@ then make sure `.NET Framework 4.8 development tools` is selected (green):
 
 Whether the other optional dependencies are checked or not should not matter for building YAMDCC.
 
-### Building MSI Fan Control
+### Building YAMDCC
 
 Once everything finishes installing, open `YAMDCC.sln` (from the downloaded Git repository) in Visual Studio by double-clicking it.
 

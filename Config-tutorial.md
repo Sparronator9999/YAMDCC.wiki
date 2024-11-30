@@ -2,10 +2,25 @@
 
 ## With YAMDCC
 
-YAMDCC will soon have the ability to automatically complete one of the included template configs
-with your laptop's default fan curves.
+Open the YAMDCC configurator, and load the config corresponding to your laptop model
+(9th-gen or older, or 10th-gen or newer):
 
-Until then, proceed with the next option:
+*TODO: screenshot*
+
+Go to `Options` > `Get default fan profile from EC...`:
+
+*TODO: screenshot*
+
+Click `Yes` on the message box that appears, then reboot your laptop.
+
+After rebooting, open YAMDCC again, and you should see a message box like this:
+
+*TODO: screenshot. The message will say:*
+*"Your laptop's default fan curves have been saved*
+*to the currently applied config successfully.*
+*Make sure to save your config! (using the "Save config" button)"*
+
+Do as it asks (save your new config). Name it after your laptop, e.g. `MSI GF63 Thin 11SC.xml`.
 
 ## Manually (based on other config)
 
