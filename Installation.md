@@ -2,7 +2,7 @@
 
 At the time of writing, there is currently no release of YAMDCC.
 
-You will have to [build the program from source](https://github.com/Sparronator9999/YAMDCC/wiki/Building)
+You will have to [build YAMDCC](https://github.com/Sparronator9999/YAMDCC/wiki/Building)
 yourself, or download pre-built binaries from [GitHub Actions](https://github.com/Sparronator9999/YAMDCC/actions)
 or [nightly.link](https://nightly.link/Sparronator9999/YAMDCC/workflows/build/main?preview).
 
@@ -15,14 +15,14 @@ Now run `YAMDCC.exe`.
 
 You should be greeted with a window similar to this:
 
-*TODO: screenshot*. The window asks if you would like to install the YAMDCC service.
+![Dialog asking to install the YAMDCC service](Media/YAMDCC-ServiceInstall.png)
 
 Click `Yes` here. This will install the YAMDCC service (responsible for keeping your fan profile
 up to date) to your computer and set it to start automatically.
 
 The main interface will now appear, assuming everything went right:
 
-*TODO: screenshot*
+![The "Fan control" interface of YAMDCC. All of the options are greyed out](Media/YAMDCC-FanControlTab-NoConf.png)
 
 If you got this far, great! You have successfully installed YAMDCC. Proceed
 [here](https://github.com/Sparronator9999/YAMDCC/wiki/Configuration) for configuration options.

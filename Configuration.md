@@ -9,11 +9,11 @@ In order, you should try the following configs:
 
 1.  The config made for your laptop, e.g. `MSI-GF63-Thin-11SC.xml` (the only laptop-specific config at the time of writing).
 2.  A config made for an almost identical laptop model, e.g. if your laptop is `11UC` or `11UD` instead of `11SC`. The fan curves may be identical between these models. You shouldn't mix CPU generations, though. **If unsure, try the third option:**
-3.  One of the two generic configs: `MSI-9th-gen-or-older.xml` or `MSI-10th-gen-or-newer.xml`. You can use the [EC-to-config tool](https://github.com/Sparronator9999/YAMDCC/wiki/Config-tutorial#with-yamdcc) to get your laptop's fan curve.
+3.  One of the three generic configs: `MSI-9th-gen-or-older.xml`, `MSI-10th-gen-or-newer.xml`, or `MSI-10th-gen-or-newer-nokeylight.xml`. You can use the [EC-to-config tool](https://github.com/Sparronator9999/YAMDCC/wiki/Config-tutorial#with-yamdcc) to get your laptop's fan curve.
 
 You should now see a fan curve similar to the following:
 
-*TODO: screenshot*
+![The "Fan control" tab of YAMDCC, with the default fan profile selected](Media/YAMDCC-FanControlTab-Default.png)
 
 By default, you will only have one fan curve: Default. This should be the default fan curve for
 your laptop, and cannot be modified.
