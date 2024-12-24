@@ -1,0 +1,11 @@
+## [Home](https://github.com/Sparronator9999/YAMDCC/wiki/Home)
+
+- [Installation](https://github.com/Sparronator9999/YAMDCC/wiki/Installation)
+- [Building](https://github.com/Sparronator9999/YAMDCC/wiki/Building)
+- [Configuration](https://github.com/Sparronator9999/YAMDCC/wiki/Configuration)
+  - [Initial setup](https://github.com/Sparronator9999/YAMDCC/wiki/Configuration#initial-setup)
+  - [The configuration interface](https://github.com/Sparronator9999/YAMDCC/wiki/Configuration#the-configuration-interface)
+- [How to make a config for YAMDCC](https://github.com/Sparronator9999/YAMDCC/wiki/Config-tutorial)
+  - [With YAMDCC](https://github.com/Sparronator9999/YAMDCC/wiki/Config-tutorial#with-yamdcc)
+  - [Manually (based on other config)](https://github.com/Sparronator9999/YAMDCC/wiki/Config-tutorial#manually-based-on-other-config)
+  - [Manually (from scratch)](https://github.com/Sparronator9999/YAMDCC/wiki/Config-tutorial#manually-from-scratch)

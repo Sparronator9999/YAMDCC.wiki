@@ -1,10 +1,12 @@
 ## Windows
 
-At the time of writing, there is currently no release of YAMDCC.
+Go to [GitHub releases](https://github.com/Sparronator9999/YAMDCC/releases) and
+download a copy of YAMDCC if you haven't already.
 
-You will have to [build YAMDCC](https://github.com/Sparronator9999/YAMDCC/wiki/Building)
-yourself, or download pre-built binaries from [GitHub Actions](https://github.com/Sparronator9999/YAMDCC/actions)
-or [nightly.link](https://nightly.link/Sparronator9999/YAMDCC/workflows/build/main?preview).
+You can also [build YAMDCC](https://github.com/Sparronator9999/YAMDCC/wiki/Building)
+yourself or download pre-built binaries from [GitHub Actions](https://github.com/Sparronator9999/YAMDCC/actions)
+or [nightly.link](https://nightly.link/Sparronator9999/YAMDCC/workflows/build/main?preview)
+if you want to test the latest changes before they're published.
 
 Once you've downloaded or built YAMDCC, copy the whole directory to somewhere where you're unlikely
 to delete it (e.g. Program Files).
@@ -25,4 +27,5 @@ The main interface will now appear, assuming everything went right:
 ![The "Fan control" interface of YAMDCC. All of the options are greyed out](Media/YAMDCC-FanControlTab-NoConf.png)
 
 If you got this far, great! You have successfully installed YAMDCC. Proceed
-[here](https://github.com/Sparronator9999/YAMDCC/wiki/Configuration) for configuration options.
+[here](https://github.com/Sparronator9999/YAMDCC/wiki/Configuration) for
+configuration options.

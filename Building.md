@@ -1,5 +1,3 @@
-# Building from source
-
 ## Downloading the source code
 
 Clone the repository using [git](https://git-scm.com/download/win): `git clone https://github.com/Sparronator9999/YAMDCC.git`.

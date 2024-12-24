@@ -1,8 +1,6 @@
-# How to make a config for YAMDCC
-
 ## With YAMDCC
 
-Open the YAMDCC configurator, and load the config corresponding to your laptop model
+Open the YAMDCC config editor, and load the config corresponding to your laptop model
 (9th-gen or older, or 10th-gen or newer):
 
 *TODO: screenshot*
