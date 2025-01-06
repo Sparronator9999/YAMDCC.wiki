@@ -18,7 +18,7 @@ After rebooting, open YAMDCC again, and you should see a message box like this:
 *to the currently applied config successfully.*
 *Make sure to save your config! (using the "Save config" button)"*
 
-Do as it asks (save your new config). Name it after your laptop, e.g. `MSI GF63 Thin 11SC.xml`.
+Do as it asks (save your new config). Name it after your laptop, e.g. `MSI-GF63-Thin-11SC.xml`.
 
 ## Manually (based on other config)
 
@@ -47,14 +47,16 @@ C:\Windows\System32>ec-probe dump
 90 | 55 64 08 03 03 03 03 03 06 0F 64 06 0F 64 23 00    <-- GPU temp down thresholds (0x92-0x97)
 A0 | 31 36 52 36 45 4D 53 31 2E 31 30 34 31 31 31 34
 B0 | 32 30 32 31 31 35 3A 35 36 3A 33 31 00 00 00 28
-C0 | 00 00 01 33 00 00 00 00 01 10 00 00 00 00 00 00
+C0 | 00 00 01 33 00 00 00 00 01 10 00 00 00 00 00 00    <-- Fan RPMs (0xC8-0xC9)
 D0 | 00 00 C0 81 4D 00 05 BC 21 01 00 00 00 00 00 00
 E0 | E2 00 00 46 0D 00 00 40 00 00 00 00 00 83 00 01
 F0 | 40 00 70 00 00 64 00 00 64 00 00 00 00 00 00 00
 ```
 
 To get the decimal number, open Windows' built in programmer calculator, switch to Hex input,
-copy and paste your value in, then switch to Dec(imal) input (screenshot coming soon).
+copy and paste your value in, then switch to Dec(imal) input:
+
+*TODO: screenshots*
 
 ### Calculating temperature down thresholds
 
