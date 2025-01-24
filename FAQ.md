@@ -102,7 +102,7 @@ If you are an MSI laptop user, try resetting the EC:
 2.  Try to find the EC reset button (it should be one of those "hole" buttons. On the GF63 Thin 11SC,
     it's on the bottom of the laptop next to the charging port).
 3.  If you found the button, press it with the end of a paperclip, SIM ejector, or similarly small
-    tool for a few seconds. Otherwise try holding the power button for 60 seconds.
+    tool for a few seconds. Otherwise try holding the power button for 60 seconds (until the power light flashes).
 
 After doing either of the above, try rebooting. If the issue persists, you can try resetting your
 BIOS settings (laptop disassembly required):
