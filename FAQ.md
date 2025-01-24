@@ -96,16 +96,22 @@ For other laptop brands, you're on your own.
 
 ## Help! My laptop stopped booting/is doing weird stuff!
 
-MSI laptop users: reset your EC:
+If you are an MSI laptop user, try resetting the EC:
 
-Shut down the laptop if it's on (force shut down if needed), then find the EC reset button
-(on the GF63 Thin 11SC, it's a small hole located on the bottom of the laptop next to the charge port)
-and press it with the end of a paperclip, SIM ejector, or similarly small tool for at least 5 seconds,
-then try rebooting.
+1.  Shut down the laptop if it's on (force shut down if needed).
+2.  Try to find the EC reset button (it should be one of those "hole" buttons. On the GF63 Thin 11SC,
+    it's on the bottom of the laptop next to the charging port).
+3.  If you found the button, press it with the end of a paperclip, SIM ejector, or similarly small
+    tool for a few seconds. Otherwise try holding the power button for 60 seconds.
 
-If the issue persists, try disconnecting all power sources, including the laptop's CMOS/clock
-battery and "main" battery (requires disassembly of laptop). Leave disconnected for a few seconds,
-then re-connect everything, re-assemble and attempt a reboot. This will reset your BIOS settings.
+After doing either of the above, try rebooting. If the issue persists, you can try resetting your
+BIOS settings (laptop disassembly required):
+
+1.  Open your laptop (your search engine is your best friend for finding disassembly guides).
+2.  Disconnect all power sources, including both the "main" battery and CMOS/clock battery
+    (small button cell, may be connected to motherboard with a small cable).
+3.  Leave disconnected for a few seconds.
+4.  Re-connect everything, re-assemble the laptop and reboot.
 
 Users of other laptop brands will need to look up instructions for their laptop to reset BIOS settings.
 
