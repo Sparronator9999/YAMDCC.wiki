@@ -1,4 +1,4 @@
-[Back to top](#) - [Home](https://github.com/Sparronator9999/YAMDCC/wiki)
+[Back to top](#) - [[Home]]
 
 Wiki under construction (that means stuff is going to be missing)!
 

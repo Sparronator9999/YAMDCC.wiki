@@ -14,7 +14,6 @@ It currently implements the following features:
 
 See the [roadmap](https://github.com/Sparronator9999/YAMDCC#roadmap) for upcoming features.
 
-If you're new, proceed to [Installation](https://github.com/Sparronator9999/YAMDCC/wiki/Installation)
-for installation instructions.
+If you're new, proceed to [[Installation]] for installation instructions.
 
 Otherwise, check the sidebar for other pages to explore.

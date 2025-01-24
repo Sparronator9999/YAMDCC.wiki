@@ -64,7 +64,7 @@ If YAMDCC finds the driver already installed, it may try to use that (potentiall
 driver instead. If it was installed with, e.g. [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor),
 you should be fine, as they implement the same workaround that YAMDCC does.
 
-Please read the [disclaimer](#disclaimers), especially the bold text, if you haven't already.
+Please read the [disclaimer](https://github.com/Sparronator9999/YAMDCC#disclaimers), especially the bold text, if you haven't already.
 
 ## Help! My fan profiles aren't being applied!
 
@@ -79,11 +79,14 @@ e.g. ThrottleStop)
 
 If the above steps don't fix your problem, search the [issue tracker](https://github.com/Sparronator9999/YAMDCC/issues)
 for similar issues, or [open a new issue](https://github.com/Sparronator9999/YAMDCC/issues/new)
-if a similar issue doesn't already exist (see the [Issues section](#issues) of the README).
+if a similar issue doesn't already exist (see the [Issues section](https://github.com/Sparronator9999/YAMDCC#issues) of the README).
 
 ## My laptop isn't supported! What do I do?
 
-[See above](#supported-laptops).
+Try following the [[config tutorial|How-to-make-a-config-for-YAMDCC]].
+
+If you're having trouble, and have an MSI laptop, you may ask in the [issue tracker](https://github.com/Sparronator9999/YAMDCC/issues)
+for help, otherwise you're on your own.
 
 ## Can you write a config for my laptop?
 

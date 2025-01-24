@@ -25,13 +25,12 @@ Do as it asks (save your new config). Name it after your laptop, e.g. `MSI-GF63-
 For MSI laptops, one of the included template configs will already have all the correct EC
 registers for you, and all you need to do is fill the default temperature thresholds.
 
-Download NoteBook FanControl from [here](https://github.com/UraniumDonut/nbfc-revive/releases)
-(don't worry, we won't be using its fan control functionality) and install it. When that's done,
-open an Administrator Command Prompt, and run `ec-probe dump`. You will see output similar to the
-following (I have added notes for where the fan curves and temp thresholds are located):
+Open an Administrator Command Prompt to YAMDCC's install directory, and run `ec-monitor --dump`.
+You will see output similar to the following (I have added notes for where the fan curves and temp
+thresholds are located):
 
 ```
-C:\Windows\System32>ec-probe dump
+C:\Windows\System32>ec-monitor --dump
 
    | 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
 ---|------------------------------------------------

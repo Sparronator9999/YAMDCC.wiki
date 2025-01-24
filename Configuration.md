@@ -20,7 +20,7 @@ In order, you should try the following configs:
 
 1.  The config made for your laptop, e.g. `MSI-GF63-Thin-11SC.xml` (the only laptop-specific config at the time of writing).
 2.  A config made for an almost identical laptop model, e.g. if your laptop's model ends in `11UC` or `11UD` instead of `11SC`, you can try `MSI-GF63-Thin-11SC.xml`. The fan configuration and curves may be identical between these models. You shouldn't mix CPU generations, though. **If unsure, try the third option:**
-3.  One of the generic configs. See [the generic config folder](https://github.com/Sparronator9999/YAMDCC/tree/main/Configs/Generic) for a full list. You can use the [EC-to-config tool](https://github.com/Sparronator9999/YAMDCC/wiki/Config-tutorial#with-yamdcc) to get your laptop's fan curve, and open an [issue](https://github.com/Sparronator9999/YAMDCC/issues) or [pull request](https://github.com/Sparronator9999/YAMDCC/pulls) so that I can fix any remaining issues and get your laptop added to the [supported laptops list](https://github.com/Sparronator9999/YAMDCC#supported-laptops).
+3.  One of the generic configs. See [the generic config folder](https://github.com/Sparronator9999/YAMDCC/tree/main/Configs/Generic) for a full list. You can use the [[EC-to-config tool|How-to-make-a-config-for-YAMDCC#with-yamdcc]] to get your laptop's fan curve, and open a [pull request](https://github.com/Sparronator9999/YAMDCC/pulls) so that I can fix any remaining issues and get your laptop added to the [supported laptops list](https://github.com/Sparronator9999/YAMDCC#supported-laptops).
 
 You should now see a fan curve similar to the following:
 
