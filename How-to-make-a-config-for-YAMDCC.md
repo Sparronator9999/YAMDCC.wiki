@@ -149,4 +149,4 @@ fans. An example fan curve config follows:
 You're on your own. See [NBFC's wiki](https://github.com/hirschmann/nbfc/wiki/How-to-create-a-NBFC-config)
 for a comprehensive guide on how to reverse-engineer your laptop's EC for fan control purposes.
 
-Another article with the YAMDCC config layout/specification will be written Soon™.
+You can read more about YAMDCC's config layout [[here|Fan-config-layout]].
