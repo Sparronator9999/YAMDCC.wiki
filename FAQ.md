@@ -6,6 +6,8 @@
 - [Why do I need administrator privileges to run this program?](#why-do-i-need-administrator-privileges-to-run-this-program)
 - [Why does this program need a kernel driver?](#why-does-this-program-need-a-kernel-driver)
 - [Doesn't WinRing0 have security issues?](#doesnt-winring0-have-security-issues)
+- [How do I fix a "The YAMDCC service failed to start" error?](#how-do-i-fix-a-the-yamdcc-service-failed-to-start-error)
+- [How do I manually uninstall the YAMDCC service?](#how-do-i-manually-uninstall-the-yamdcc-service)
 - [Help! My fan profiles aren't being applied!](#help-my-fan-profiles-arent-being-applied)
 - [My laptop isn't supported! What do I do?](#my-laptop-isnt-supported-what-do-i-do)
 - [Can you write a config for my laptop?](#can-you-write-a-config-for-my-laptop)
@@ -65,6 +67,42 @@ driver instead. If it was installed with, e.g. [LibreHardwareMonitor](https://gi
 you should be fine, as they implement the same workaround that YAMDCC does.
 
 Please read the [disclaimer](https://github.com/Sparronator9999/YAMDCC#disclaimers), especially the bold text, if you haven't already.
+
+## How do I fix a "The YAMDCC service failed to start" error?
+
+There are currently two known reasons for this error to appear:
+
+1. The YAMDCC service executable (`yamdccsvc`) has been moved or deleted since it was installed, or
+2. The YAMDCC service crashed during startup.
+
+You can fix the first error reason by moving YAMDCC back to its original location
+when the service was last installed, or by [manually uninstalling it](#how-do-i-manually-uninstall-the-yamdcc-service).
+
+The second reason for the error is a bit harder to diagnose. If you're sure the YAMDCC
+service hasn't been moved, [open a new issue](https://github.com/Sparronator9999/YAMDCC/issues/new)
+with the latest service log (located at `C:\ProgramData\Sparronator9999\YAMDCC\Logs\yamdccsvc.log`).
+
+## How do I manually uninstall the YAMDCC service?
+
+If you can't get the YAMDCC service to start (which is needed to get to the
+config editor's `Uninstall service` option), try the following steps to
+manually uninstall the YAMDCC service:
+
+1.  Open an Administrator Command Prompt and `cd` to the following folder:
+    `C:\Windows\Microsoft.NET\Framework64\v4.0.30319`.
+2.  Locate your copy of `yamdccsvc.exe`, hold `Shift`, and right-click it,
+    then select `Copy as path`.
+3.  Run the following command in the Command Prompt you opened earlier:
+   `installutil /u "C:\path\to\yamdccsvc"`, replacing the path with the one you
+    copied.
+4.  Verify that `YAMDCC Service` no longer appears in the list of services in
+   `services.msc`.
+5.  If the `installutil` command failed, you can also try `sc delete yamdccsvc`
+    in an admin Command Prompt to force-delete the service.
+
+(answer copied from [this issue comment](https://github.com/Sparronator9999/YAMDCC/issues/53#issuecomment-2649010764))
+
+You should now be able to launch the Config Editor to re-install the YAMDCC service.
 
 ## Help! My fan profiles aren't being applied!
 
