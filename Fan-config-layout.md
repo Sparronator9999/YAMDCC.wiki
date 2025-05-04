@@ -15,19 +15,19 @@
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <YAMDCC_Config xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Ver="1">
-	<!-- Basic config information (laptop manufacturer + model, config author)-->
-	<FanConfs>
-		<FanConf>
-			<!-- Fan configuration: stores information on how to apply fan profiles -->
-			<FanCurveConf>
-				<!-- Fan curve configuration: stores user-created fan profiles -->
-			</FanCurveConf>
-		</FanConf>
-	</FanConfs>
-	<!-- MSI-specific features (FullBlastConf, ChargeLimitConf, PerfModeConf, KeySwapConf, KeyLightConf) -->
-	<RegConfs>
-		<!-- Register write configuration: any number of <RegConf> elements. -->
-	</RegConfs>
+    <!-- Basic config information (laptop manufacturer + model, config author)-->
+    <FanConfs>
+        <FanConf>
+            <!-- Fan configuration: stores information on how to apply fan profiles -->
+            <FanCurveConf>
+                <!-- Fan profile configuration: stores user-created fan profiles -->
+            </FanCurveConf>
+        </FanConf>
+    </FanConfs>
+    <!-- MSI-specific features (FullBlastConf, ChargeLimitConf, PerfModeConf, KeySwapConf, KeyLightConf) -->
+    <RegConfs>
+        <!-- Register write configuration: any number of <RegConf> elements. -->
+    </RegConfs>
 </FanControlConfig>
 ```
 
@@ -308,6 +308,13 @@ An array of EC register configs to apply to the laptop.
 These may be used to enable fan control via YAMDCC (e.g. by fixing fan profiles not being applied correctly), or to provide simple setting toggles (NOTE: RegConfs are not yet exposed in the config editor).
 
 ### `RegConf`
+
+> [!IMPORTANT]
+>
+> EC register configs are deprecated, and will be removed in a future YAMDCC release.
+>
+> This config option was added before the MSI EC was understood well enough to get custom
+> fan profiles working properly and is no longer required in modern versions of YAMDCC.
 
 A single EC register config.
 
