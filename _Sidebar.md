@@ -1,7 +1,7 @@
 ## [Home](https://github.com/Sparronator9999/YAMDCC/wiki/Home)
 
 - [[Installation]]
-- [[Building]]
+- [[Compiling]]
 - [[Configuration]]
   - [[Loading a YAMDCC config|Configuration#loading-a-yamdcc-config]]
   - [[The configuration interface|Configuration#the-configuration-interface]]
