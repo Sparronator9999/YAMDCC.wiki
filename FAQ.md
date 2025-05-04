@@ -5,6 +5,7 @@
 - [How does this program work?](#how-does-this-program-work)
 - [Why do I need administrator privileges to run this program?](#why-do-i-need-administrator-privileges-to-run-this-program)
 - [Why does this program need a kernel driver?](#why-does-this-program-need-a-kernel-driver)
+- [My antivirus flags this program (or one of its files) as a virus!](#my-antivirus-flags-this-program-or-one-of-its-files-as-a-virus)
 - [Doesn't WinRing0 have security issues?](#doesnt-winring0-have-security-issues)
 - [How do I fix a "The YAMDCC service failed to start" error?](#how-do-i-fix-a-the-yamdcc-service-failed-to-start-error)
 - [How do I manually uninstall the YAMDCC service?](#how-do-i-manually-uninstall-the-yamdcc-service)
@@ -49,6 +50,17 @@ YAMDCC service once it's running.
 Because communicating with the EC requires low-level hardware access, something only possible from
 within the kernel. This program achieves this with [WinRing0](https://github.com/GermanAizek/WinRing0).
 
+## My antivirus flags this program (or one of its files) as a virus!
+
+Microsoft finally decided that WinRing0 was insecure enough to be worth blocking with their own
+Windows Defender. See [this discussion](https://github.com/Sparronator9999/YAMDCC/discussions/67)
+for more information.
+
+Their reasoning is sound (see the [next question](#doesnt-winring0-have-security-issues)), however
+there is currently no alternative that YAMDCC can use. I can write my own driver, however I don't
+have the means to get it signed because Microsoft insists on their driver signing program only
+being affordable for big corporations.
+
 ## Doesn't WinRing0 have security issues?
 
 [Yes](https://voidsec.com/crucial-mod-utility-lpe-cve-2021-41285/), however YAMDCC mitigates this
@@ -60,6 +72,10 @@ how this slipped through during development, but here we are. Unfortunately the
 [updated fork of WinRing0](https://github.com/GermanAizek/WinRing0) that *does* fix this
 vulnerability driver-side doesn't have a binary release due to Microsoft's strict driver signing
 requirements.
+
+I actually wrote a very slimmed-down version of WinRing0 with just the functionality I need, but
+again I can't get it signed due to Microsoft's driver signing requirements (which includes
+acquiring a several-hundred dollar code-signing certificate).
 
 NOTE:
 If YAMDCC finds the driver already installed, it may try to use that (potentially vulnerable)
