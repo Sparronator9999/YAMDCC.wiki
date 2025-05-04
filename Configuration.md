@@ -14,15 +14,14 @@
 If you came here from Installation, most options will be greyed out. That's because you need to
 load a config to start configuring fan settings.
 
-In the config editor, click `File`, then `Load config`. Navigate to your laptop's config (or a generic config for your laptop).
-
-In order, you should try the following configs:
+First, download a config for your laptop from [here](https://github.com/Sparronator9999/YAMDCC/tree/main/Configs). You should try to find a config for your laptop in the following order:
 
 1.  The config made for your laptop, e.g. `MSI-GF63-Thin-11SC.xml` (the only laptop-specific config at the time of writing).
 2.  A config made for an almost identical laptop model, e.g. if your laptop's model ends in `11UC` or `11UD` instead of `11SC`, you can try `MSI-GF63-Thin-11SC.xml`. The fan configuration and curves may be identical between these models. You shouldn't mix CPU generations, though. **If unsure, try the third option:**
 3.  One of the generic configs. See [the generic config folder](https://github.com/Sparronator9999/YAMDCC/tree/main/Configs/Generic) for a full list. You can use the [[EC-to-config tool|How-to-make-a-config-for-YAMDCC#with-yamdcc]] to get your laptop's fan curve, and open a [pull request](https://github.com/Sparronator9999/YAMDCC/pulls) so that I can fix any remaining issues and get your laptop added to the [supported laptops list](https://github.com/Sparronator9999/YAMDCC#supported-laptops).
+In the config editor, click `File`, then `Load config`. Navigate to your laptop's config (or a generic config for your laptop).
 
-You should now see a fan curve similar to the following:
+You should now see a fan profile similar to the following:
 
 ![The "Fan control" tab of YAMDCC, with the default fan profile selected](Media/YAMDCC-FanControlTab-Default.png)
 
@@ -30,6 +29,10 @@ By default, you will only have one fan curve: Default. This should be the defaul
 your laptop, and cannot be modified.
 
 ## The configuration interface
+
+> [!NOTE]
+>
+> This page is incomplete, and shows a screenshot from an older version of YAMDCC. Newer features will not be shown here (sorry).
 
 This is where you will do most of your fan profile tweaking.
 
@@ -104,8 +107,8 @@ The `Default` fan profile cannot be deleted.
 
 ### Adjusting a fan profile
 
-Soon™
+Soon™. In the meantime, the Config Editor has tips on how you should configure your custom fan profile.
 
 ## Extra settings
 
-Soon™
+Soon™.
