@@ -25,12 +25,13 @@ Do as it asks (save your new config). Name it after your laptop, e.g. `MSI-GF63-
 For MSI laptops, one of the included template configs will already have all the correct EC
 registers for you, and all you need to do is fill the default temperature thresholds.
 
-Open an Administrator Command Prompt to YAMDCC's install directory, and run `ec-monitor --dump`.
-You will see output similar to the following (I have added notes for where the fan curves and temp
+Open an Administrator Command Prompt to YAMDCC's install directory, and run `ec-inspect dump`
+(you can also shorten every ec-inspect command, i.e. `ec-inspect d` is equivalent to `ec-inspect dump`).
+You will see output similar to the following (I have added notes for where the fan profiles and temp
 thresholds are located):
 
 ```
-C:\Windows\System32>ec-monitor --dump
+C:\Windows\System32>ec-inspect dump
 
    | 00 01 02 03 04 05 06 07 08 09 0A 0B 0C 0D 0E 0F
 ---|------------------------------------------------
@@ -93,8 +94,8 @@ And for the GPU fan:
 ### Writing the config
 
 You will then need to copy your obtained values into the appropriate section of the config
-(CPU Fan or GPU Fan). Note that laptops with one physical fan still have controls for two "virtual"
-fans. An example fan curve config follows:
+(CPU Fan or GPU Fan). Note that no matter how many physical fans your laptop has, there will
+always be controls for two "virtual" fans. An example fan profile config follows:
 
 ```xml
 <FanCurveConfs>
