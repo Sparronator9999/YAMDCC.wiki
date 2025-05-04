@@ -7,7 +7,7 @@ You can also download pre-built binaries from [GitHub Actions](https://github.co
 or [nightly.link](https://nightly.link/Sparronator9999/YAMDCC/workflows/build/main?preview)
 if you want to test the latest changes before they're published as releases.
 
-See the [[Compiling]] for instructions on how to build YAMDCC and install its service.
+See [[Compiling]] for instructions on how to build YAMDCC and install its service.
 
 If you downloaded a pre-built copy of YAMDCC, double-click to run it, then follow the installation prompts.
 
