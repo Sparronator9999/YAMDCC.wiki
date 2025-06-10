@@ -2,6 +2,8 @@
 
 - [What versions of Windows do you support?](#what-versions-of-windows-do-you-support)
 - [Can you please make a Linux version?](#can-you-please-make-a-linux-version)
+- [Can I use this with MSI Center (or Feature Manager)?](#can-i-use-this-with-msi-center-or-feature-manager)
+- [What is Feature Manager?](#what-is-feature-manager)
 - [How does this program work?](#how-does-this-program-work)
 - [Why do I need administrator privileges to run this program?](#why-do-i-need-administrator-privileges-to-run-this-program)
 - [Why does this program need a kernel driver?](#why-does-this-program-need-a-kernel-driver)
@@ -31,6 +33,26 @@ Soon™.
 
 Use one of the [many](https://github.com/dmitry-s93/MControlCenter) [other](https://github.com/gourav1100/isw)
 [projects](https://github.com/YoCodingMonster/OpenFreezeCenter) on GitHub instead while you wait.
+
+## Can I use this with MSI Center (or Feature Manager)?
+
+Technically, there's nothing stopping you from running both YAMDCC and MSI Center/Feature Manager on
+the same system, however **you will almost certainly experience problems** due to both programs
+interfering with each other.
+
+Therefore, I recommend uninstalling MSI Center/Feature Manager before installing YAMDCC, or if you
+want to switch between the two programs, make sure MSI Center/Feature Manager and its service (last
+time I checked, it was called `MSI NBFoundation Service`/`Feature Manager Service`) do not start up
+with the system.
+
+## What is Feature Manager?
+
+Feature Manager is a heavily stripped down version of MSI Center, developed for a Turkish MSI
+sub-vendor named [GameGaraj](https://www.gamegaraj.com/suruculer/) (note: this website is in Turkish).
+Feature Manager is used on these laptops as there are Turkish data laws restricting the data that
+regular MSI Center collects.
+
+See [this discussion](https://github.com/Sparronator9999/YAMDCC/discussions/57).
 
 ## How does this program work?
 
