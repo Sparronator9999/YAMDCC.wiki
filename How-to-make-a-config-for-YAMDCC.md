@@ -14,7 +14,7 @@ Click `Yes` on the message box that appears, then reboot your laptop.
 After rebooting, open YAMDCC again, and you should see a message box like this:
 
 *TODO: screenshot. The message will say:*
-*"Your laptop's default fan curves have been saved*
+*"Your laptop's default fan profiles have been saved*
 *to the currently applied config successfully.*
 *Make sure to save your config! (using the "Save config" button)"*
 
@@ -102,7 +102,7 @@ always be controls for two "virtual" fans. An example fan profile config follows
 <FanCurveConfs>
     <FanCurveConf>
         <Name>Default</Name>
-        <Desc>The manufacturer default CPU fan curve.</Desc>
+        <Desc>The manufacturer default CPU fan profile.</Desc>
         <TempThresholds>
             <TempThreshold>
                 <UpThreshold>0</UpThreshold>

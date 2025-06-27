@@ -57,7 +57,7 @@ See [this discussion](https://github.com/Sparronator9999/YAMDCC/discussions/57).
 ## How does this program work?
 
 YAMDCC works by accessing your laptop's embedded controller (aka, the EC). Many settings that
-can be configured with MSI Center are stored here, including fan curve, performance mode,
+can be configured with MSI Center are stored here, including fan profile, performance mode,
 and the Win/Fn key swap setting.
 
 ## Why do I need administrator privileges to run this program?
