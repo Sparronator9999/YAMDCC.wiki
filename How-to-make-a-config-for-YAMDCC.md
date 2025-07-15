@@ -1,5 +1,7 @@
 ## With YAMDCC
 
+**You probably want to use this method if you have an MSI laptop.**
+
 Open the YAMDCC config editor, and load the config corresponding to your laptop model
 (9th-gen or older, or 10th-gen or newer):
 
