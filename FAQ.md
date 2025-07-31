@@ -36,14 +36,16 @@ Use one of the [many](https://github.com/dmitry-s93/MControlCenter) [other](http
 
 ## Can I use this with MSI Center (or Feature Manager)?
 
-Technically, there's nothing stopping you from running both YAMDCC and MSI Center/Feature Manager on
-the same system, however **you will almost certainly experience problems** due to both programs
-interfering with each other.
+I **do not recommend** running MSI Center or Feature Manager and YAMDCC at the
+same time. They will interfere with each other, particularly when it comes to
+features implemented by both programs. One instance of this is
+[fan profiles applied by YAMDCC being picked up by MSI Center as the system default](https://github.com/Sparronator9999/YAMDCC/issues/98#issuecomment-2987043244),
+leading to YAMDCC also incorrectly seeing MSI Center's "default" profiles being
+seen as the default fan profile when using EC-to-config.
 
-Therefore, I recommend uninstalling MSI Center/Feature Manager before installing YAMDCC, or if you
-want to switch between the two programs, make sure MSI Center/Feature Manager and its service (last
-time I checked, it was called `MSI NBFoundation Service`/`Feature Manager Service`) do not start up
-with the system.
+If you insist on having MSI Center/Feature Manager and YAMDCC installed at the
+same time, make sure YAMDCC's service isn't running before starting MSI
+Center/Feature Manager, and vice versa.
 
 ## What is Feature Manager?
 
