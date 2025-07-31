@@ -133,21 +133,21 @@ The `UpThresholdRegs` and `DownThresholdRegs` sections must have the same number
 
 ### `UpThresholdRegs`
 
-An array of EC registers that the fan curve up thresholds are written to.
+An array of EC registers that the fan profile up thresholds are written to.
 
 ### `DownThresholdRegs`
 
-An array of EC registers that the fan curve down thresholds are written to.
+An array of EC registers that the fan profile down thresholds are written to.
 
 **NOTE:**
 
 YAMDCC is currently hardcoded to write down thresholds as an offset from up thresholds (calculated using: `upThreshold - downThreshold`).
 
-This works for MSI laptops, but may not be true for other laptop brands that use similar fan curves.
+This works for MSI laptops, but may not be true for other laptop brands that use similar fan profiles.
 
 ### `FanCurveRegs`
 
-An array of EC registers that the fan curve speeds are written to.
+An array of EC registers that the fan profile speeds are written to.
 
 ## Fan profile configuration
 
