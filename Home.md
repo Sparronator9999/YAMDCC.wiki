@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+>
+> This wiki is currently quite outdated (and was never really finished in the first place). **Expect stuff to be missing** for the forseeable future.
+
 Welcome to the YAMDCC wiki!
 
 YAMDCC (Yet Another MSI Dragon Center Clone) is a lightweight alternative to
