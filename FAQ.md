@@ -12,6 +12,7 @@
 - [How do I fix a "The YAMDCC service failed to start" error?](#how-do-i-fix-a-the-yamdcc-service-failed-to-start-error)
 - [How do I manually uninstall the YAMDCC service?](#how-do-i-manually-uninstall-the-yamdcc-service)
 - [Help! My fan profiles aren't being applied!](#help-my-fan-profiles-arent-being-applied)
+- [I'm getting a "Service command GetKeyLightBright failed to run" error when running the Config Editor?](#im-getting-a-service-command-getkeylightbright-failed-to-run-error-when-running-the-config-editor)
 - [My laptop isn't supported! What do I do?](#my-laptop-isnt-supported-what-do-i-do)
 - [Can you write a config for my laptop?](#can-you-write-a-config-for-my-laptop)
 - [Help! My laptop stopped booting/is doing weird stuff!](#help-my-laptop-stopped-bootingis-doing-weird-stuff)
@@ -158,6 +159,22 @@ e.g. ThrottleStop)
 If the above steps don't fix your problem, search the [issue tracker](https://github.com/Sparronator9999/YAMDCC/issues)
 for similar issues, or [open a new issue](https://github.com/Sparronator9999/YAMDCC/issues/new)
 if a similar issue doesn't already exist (see the [Issues section](https://github.com/Sparronator9999/YAMDCC#issues) of the README).
+
+## I'm getting a "Service command GetKeyLightBright failed to run" error when running the Config Editor?
+
+This message usually appears when you try to adjust the keyboard backlight
+brightness on a laptop that either:
+
+- doesn't have a keyboard backlight (obviously), or
+- has an RGB keyboard backlight (more common on newer MSI laptops).
+
+YAMDCC does not support RGB keyboards, and so you will get this error when
+using a [generic config](https://github.com/Sparronator9999/YAMDCC/tree/main/Configs/Generic)
+with keyboard backlight support enabled. Use one with "-nokeylight" appended
+to the end of the config name.
+
+If you're sure your laptop has a monochrome (single-colour) keyboard backlight,
+and are still getting this error, [create a bug report](https://github.com/Sparronator9999/YAMDCC/issues/new?template=bug_report.md).
 
 ## My laptop isn't supported! What do I do?
 
